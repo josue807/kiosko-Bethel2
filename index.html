@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pedido Restaurante</title>
+</head>
+<body>
+    <h2>Haz tu pedido</h2>
+    <form id="formulario">
+        <label>
+            Nombre:
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+        </label>
+        <br><br>
+
+        <h3>Comidas</h3>
+        <label>
+            Pizza (€10):
+            <input type="number" id="pizza" name="pizza" min="0" value="0">
+        </label>
+        <br>
+        <label>
+            Hamburguesa (€8):
+            <input type="number" id="hamburguesa" name="hamburguesa" min="0" value="0">
+        </label>
+        <br><br>
+
+        <h3>Bebidas</h3>
+        <label>
+            Coca-Cola (€2):
+            <input type="number" id="cocacola" name="cocacola" min="0" value="0">
+        </label>
+        <br>
+        <label>
+            Agua (€1):
+            <input type="number" id="agua" name="agua" min="0" value="0">
+        </label>
+        <br><br>
+
+        <h3>Postres</h3>
+        <label>
+            Helado (€3):
+            <input type="number" id="helado" name="helado" min="0" value="0">
+        </label>
+        <br><br>
+
+        <p>Total: €<span id="total">0</span></p>
+
+        <input type="submit" value="Enviar Pedido">
+    </form>
+
+    <script src="scrip.js"></script>
+</body>
+</html>
